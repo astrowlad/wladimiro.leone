@@ -1,0 +1,242 @@
+.research-project-link {
+  display: grid;
+  gap: 5px;
+  margin-top: 24px;
+  padding: 16px 18px;
+  color: #ffffff;
+  background: linear-gradient(135deg, #6858e8, #2875a8);
+  border: 1px solid rgba(156, 230, 255, 0.32);
+  border-radius: 14px;
+  box-shadow: 0 15px 34px rgba(33, 38, 100, 0.3);
+  transition: transform 0.22s, box-shadow 0.22s;
+}
+
+.research-project-link:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 22px 46px rgba(33, 38, 100, 0.42);
+}
+
+.research-project-link strong {
+  font-size: 1rem;
+}
+
+.research-project-link span {
+  color: #d7efff;
+  font-size: 0.82rem;
+  line-height: 1.45;
+}
+
+.astrotiming-section {
+  color: #ffffff;
+  background:
+    radial-gradient(circle at 88% 8%, rgba(71, 183, 255, 0.22), transparent 28%),
+    radial-gradient(circle at 8% 94%, rgba(126, 94, 255, 0.2), transparent 30%),
+    #080b21;
+  position: relative;
+  overflow: hidden;
+}
+
+.astrotiming-section::before {
+  content: "τ";
+  position: absolute;
+  right: -3vw;
+  top: 12%;
+  color: rgba(255, 255, 255, 0.035);
+  font-family: Georgia, serif;
+  font-size: clamp(15rem, 34vw, 34rem);
+  line-height: 0.8;
+  pointer-events: none;
+}
+
+.astrotiming-layout {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(300px, 0.65fr);
+  gap: 26px;
+  padding-top: 58px;
+}
+
+.astrotiming-project,
+.manual-card {
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 26px;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.28);
+}
+
+.astrotiming-project {
+  padding: clamp(30px, 5vw, 58px);
+  background: linear-gradient(145deg, rgba(24, 29, 70, 0.94), rgba(12, 16, 44, 0.92));
+}
+
+.project-label,
+.manual-format {
+  display: inline-block;
+  color: #96e4ff;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+.astrotiming-project h3 {
+  max-width: 780px;
+  margin: 22px 0;
+  letter-spacing: -0.045em;
+  font-size: clamp(2.15rem, 4.4vw, 4.8rem);
+  line-height: 1.03;
+}
+
+.astrotiming-project > p {
+  max-width: 780px;
+  margin: 0;
+  color: #c3c9dc;
+  line-height: 1.78;
+}
+
+.astrotiming-project ul {
+  display: grid;
+  gap: 12px;
+  margin: 32px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.astrotiming-project li {
+  position: relative;
+  padding-left: 25px;
+  color: #dce1ef;
+  line-height: 1.55;
+}
+
+.astrotiming-project li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.65em;
+  width: 9px;
+  height: 9px;
+  background: #77d9ff;
+  border-radius: 50%;
+  box-shadow: 0 0 0 5px rgba(119, 217, 255, 0.12);
+}
+
+.astrotiming-actions,
+.manual-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 11px;
+  margin-top: 38px;
+}
+
+.project-button,
+.manual-actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 12px 18px;
+  border-radius: 12px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  transition: transform 0.2s, background 0.2s, border-color 0.2s;
+}
+
+.project-button:hover,
+.manual-actions a:hover {
+  transform: translateY(-3px);
+}
+
+.github-button {
+  color: #08101c;
+  background: #9ce6ff;
+}
+
+.paper-button {
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.manual-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  padding: 34px;
+  color: #151a31;
+  background: linear-gradient(165deg, #f7fbff, #dcecf9);
+}
+
+.manual-card .manual-format {
+  color: #3976a2;
+}
+
+.manual-symbol {
+  display: grid;
+  place-items: center;
+  width: 82px;
+  height: 82px;
+  margin: 34px 0 30px;
+  color: #ffffff;
+  background: #2877b6;
+  border-radius: 23px;
+  font-family: Georgia, serif;
+  font-size: 3.5rem;
+  box-shadow: 0 18px 38px rgba(40, 119, 182, 0.3);
+}
+
+.manual-card h3 {
+  margin: 0 0 16px;
+  letter-spacing: -0.035em;
+  font-size: clamp(1.8rem, 3vw, 2.7rem);
+  line-height: 1.08;
+}
+
+.manual-card p {
+  margin: 0;
+  color: #536079;
+  line-height: 1.7;
+}
+
+.manual-actions {
+  margin-top: auto;
+  padding-top: 36px;
+}
+
+.manual-actions a {
+  color: #ffffff;
+  background: #2877b6;
+}
+
+.manual-actions a:last-child {
+  color: #245b83;
+  border: 1px solid rgba(36, 91, 131, 0.25);
+  background: rgba(255, 255, 255, 0.62);
+}
+
+@media (max-width: 900px) {
+  .astrotiming-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .manual-card {
+    min-height: 470px;
+  }
+}
+
+@media (max-width: 650px) {
+  .astrotiming-project,
+  .manual-card {
+    padding: 26px 21px;
+    border-radius: 20px;
+  }
+
+  .astrotiming-actions,
+  .manual-actions {
+    flex-direction: column;
+  }
+
+  .project-button,
+  .manual-actions a {
+    width: 100%;
+  }
+}
